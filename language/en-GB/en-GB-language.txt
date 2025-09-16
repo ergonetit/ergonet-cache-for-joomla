@@ -1,0 +1,4 @@
+PLG_SYSTEM_ERGONETVARNISHCACHE="Ergonet Varnish Cache"
+PLG_SYSTEM_ERGONETVARNISHCACHE_XML_DESCRIPTION="<h1>ERGONET VARNISH CACHE FOR JOOMLA!</h1> <p> Ergonet Varnish Cache is a free plugin developed by Ergonet srl, an Italian hosting company, to improve performance of a website developed in Joomla!. </p> <h3>BENEFITS</h3> <p> Using a reverse proxy system based on Varnish web accelerator will increase performance of your Joomla! site starting from a minimum of 30% to a maximum of 60%. Remember that the performance improvement will also depend on the entire optimization strategy of your website. </p>"
+PLG_SYSTEM_ERGONETVARNISHCACHE_COOKIE_LIFETIME_LABEL="Cookie Lifetime (days)"
+PLG_SYSTEM_ERGONETVARNISHCACHE_COOKIE_LIFETIME_DESC="Number of days the cookie will be valid for logged-in users"
