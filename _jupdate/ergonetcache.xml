@@ -1,0 +1,19 @@
+<updates>
+    <update>
+        <name>Ergonet Cache</name>
+        <client>site</client>
+        <type>plugin</type>
+        <element>PlgSystemErgonetcache</element>
+        <version>2.0</version>
+        <description>Ergonet Cache for Joomla!</description>
+        <infourl title="Ergonet ">https://www.ergonet.it</infourl>
+        <folder>system</folder>
+        <downloads>
+            <downloadurl type="full" format="zip">https://github.com/ergonetit/ergonet-cache-for-joomla/archive/master.zip</downloadurl>
+        </downloads>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <targetplatform name="joomla" version="5.*"/>
+    </update>
+</updates>

@@ -10,6 +10,7 @@
 	<version>2.0</version>
 	<namespace path="src">Ergonet\Plugin\System\Ergonetcache</namespace>
 	<description>PLG_SYSTEM_ERGONETCACHE_XML_DESCRIPTION</description>
+    <server type="extension" priority="1" name="Ergonet Update Site">https://github.com/ergonetit/ergonet-cache-for-joomla/tree/main/_jupdate/ergonetcache.xml</server>
 
 	<files>
 		<filename plugin="ergonetcache">ergonetcache.php</filename>
