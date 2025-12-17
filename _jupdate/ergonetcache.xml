@@ -3,7 +3,7 @@
         <name>Ergonet Cache</name>
         <client>site</client>
         <type>plugin</type>
-        <element>PlgSystemErgonetcache</element>
+        <element>ergonetcache</element>
         <version>2.0</version>
         <description>Ergonet Cache for Joomla!</description>
         <infourl title="Ergonet ">https://www.ergonet.it</infourl>
